@@ -140,5 +140,5 @@ npm start
 
 ## Demo
 
-> A screen recording will be added once the project is deployed.
+> (https://youtu.be/XzUjXL5i5KI).
 <!-- https://youtu.be/XzUjXL5i5KI -->
